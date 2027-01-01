@@ -10,6 +10,7 @@
 
 
 ```text
+
             *    (  )   *          *
      .            )(          *          .
           /\_/\   ||      .        *
@@ -28,7 +29,8 @@
  |  * Goal      : HAVE FUN                           |
  +---------------------------------------------------+
 ```
-#
+<img src="cat.svg" width="100%" alt="Cat typing on a laptop">
+
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&color=D63384&center=true&vCenter=true&width=700&lines=%E2%9C%A7+ABOUT+ME+%E2%9C%A7" alt="About Me" />
 </div>
@@ -44,7 +46,7 @@ I am KHOO XIN, a COMPUTER SCIENCE student at UTM. I enjoy turning ideas into wor
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&color=D63384&center=true&vCenter=true&width=700&lines=%E2%9C%A7+TECHNICAL+ARSENAL+%E2%9C%A7" alt="Technical Arsenal" />
 </div>
-
+<img src="orbit.svg" width="100%" alt="C++, Java and HTML in orbit">
 <img width="1600" height="608" alt="image" src="https://github.com/user-attachments/assets/90da8a1c-07ed-4020-9ff0-9503760c69e8" />
 
 </div>
@@ -53,7 +55,7 @@ I am KHOO XIN, a COMPUTER SCIENCE student at UTM. I enjoy turning ideas into wor
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&color=D63384&center=true&vCenter=true&width=700&lines=%E2%9C%A7+RESEARCH+AND+INTERESTS+%E2%9C%A7" alt="Research And Interests" />
 </div>
-
+<img src="network.svg" width="100%" alt="Data moving through a network">
 <div align="center">
 <img width="1600" height="496" alt="image" src="https://github.com/user-attachments/assets/d968b179-7077-4e03-b7a3-aed7811f439f" />
 
@@ -88,8 +90,8 @@ I am KHOO XIN, a COMPUTER SCIENCE student at UTM. I enjoy turning ideas into wor
 </td>
 </tr>
 </table>
+<img src="hearts.svg" width="100%" alt="">
 
-#
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&color=D63384&center=true&vCenter=true&width=700&lines=%E2%9C%A7+GITHUB+ANALYTICS+%E2%9C%A7" alt="Github Analytics" />
 </div>
