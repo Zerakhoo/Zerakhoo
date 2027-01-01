@@ -8,6 +8,13 @@
 <img src="https://img.shields.io/badge/Major-Computer_Science-d63384?style=flat-square&labelColor=ff8fbd" alt="Major" />
 </div>
 
+<br>
+<img src="cat.svg" width="100%" alt="Cat typing on a laptop">
+
+<br>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&color=D63384&center=true&vCenter=true&width=700&lines=%E2%9C%A7+ABOUT+ME+%E2%9C%A7" alt="About Me" />
+</div>
 
 ```text
 
@@ -20,26 +27,19 @@
         (__| |__)            |___________|
  ________________________________|___|________
 
- +---------------------------------------------------+
- |  Hi! I'm KHOO XIN                                 |
- |  A COMPUTER SCIENCE student who loves to build.   |
- |                                                   |
- |  * Exploring : NETWORKING                         |
- |  * Vibe      : ENJOY                              |
- |  * Goal      : HAVE FUN                           |
- +---------------------------------------------------+
+ +---------------------------------------------------------------------------------------------------+
+ |  Hi! I'm KHOO XIN                                                                                 |
+ |  A COMPUTER SCIENCE student at UTM who loves to build.                                            |
+ |                                                                                                   |
+ |  * Education : Bachelor of Computer Science (Computer Networks & Security)                        |
+ |  * Exploring : C++, HTML, Java                                                                    |
+ |  * Vibe      : Have fun and enjoy everyday                                                        |
+ |  * Goal      : Turning ideas into working projects and learning something new along the way       |
+ |  * Open to   : collaborations and internships                                                     |
+ |  * Reach me  : khooxin007@gmail.com                                                               | 
+ +---------------------------------------------------------------------------------------------------+
 ```
-<img src="cat.svg" width="100%" alt="Cat typing on a laptop">
 
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&color=D63384&center=true&vCenter=true&width=700&lines=%E2%9C%A7+ABOUT+ME+%E2%9C%A7" alt="About Me" />
-</div>
-
-I am KHOO XIN, a COMPUTER SCIENCE student at UTM. I enjoy turning ideas into working projects and learning something new along the way.
-
-- 🌱 Currently learning: C++, HTML, Java
-- 🤝 Open to: collaborations and internships
-- 📫 Reach me: khooxin007@gmail.com
 </div>
 
 #
